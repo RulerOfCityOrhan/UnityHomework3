@@ -1,0 +1,16 @@
+# Sadece Unity projesinin üç klasörü gönderilir: Assets, Packages, ProjectSettings
+/*
+!/.gitignore
+!/Assets/
+!/Packages/
+!/ProjectSettings/
+
+# GitHub 100 MB sınırını aşan dosya (292 MB, demo şehrin bake edilmiş ışık verisi)
+/Assets/Versatile Studio Assets/Demo City By Versatile Studio/Scenes/demo_city_night/LightingData.asset
+
+# Yedek / geçici dosyalar
+*.bak
+*.orig
+*.tmp
+*.swp
+.DS_Store
